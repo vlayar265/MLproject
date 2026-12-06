@@ -1,0 +1,5 @@
+data/
+model.joblib
+img_emb.npy
+.ipynb_checkpoints/
+__pycache__/
